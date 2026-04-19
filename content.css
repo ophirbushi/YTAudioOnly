@@ -14,9 +14,13 @@ html.yt-audio-only-active ytd-video-preview {
     display: none !important;
 }
 
+html.yt-audio-only-active ytd-merch-shelf-renderer {
+    display: none !important;
+}
+
 /* Blur all thumbnails */
 html.yt-audio-only-active yt-thumbnail-view-model {
-  filter: brightness(0.4) !important;
+  filter: brightness(0.7) !important;
 }
 
 html.yt-audio-only-active yt-thumbnail-view-model img {
