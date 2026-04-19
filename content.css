@@ -5,30 +5,20 @@ html.yt-audio-only-active video.html5-main-video {
   max-height: 0 !important;
 }
 
-/* Collapse the player container so no black void remains */
-html.yt-audio-only-active .html5-video-player,
-html.yt-audio-only-active #movie_player {
-  height: 80px !important;
-  min-height: 0 !important;
-  background: #0f0f0f !important;
+/* Block hover video previews on the home/search feed */
+html.yt-audio-only-active ytd-moving-thumbnail-renderer {
+  display: none !important;
 }
 
-/* Keep controls visible */
-html.yt-audio-only-active .ytp-chrome-bottom {
-  position: relative !important;
-  bottom: 0 !important;
+html.yt-audio-only-active ytd-video-preview {
+    display: none !important;
 }
 
-/* Show an "Audio Only" label inside the player */
-html.yt-audio-only-active .html5-video-player::before {
-  content: "🎵 Audio Only";
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  height: 80px;
-  color: #aaa;
-  font-size: 14px;
-  font-family: "YouTube Noto", Roboto, Arial, sans-serif;
-  letter-spacing: 0.05em;
-  pointer-events: none;
+/* Blur all thumbnails */
+html.yt-audio-only-active yt-thumbnail-view-model {
+  filter: brightness(0.4) !important;
+}
+
+html.yt-audio-only-active yt-thumbnail-view-model img {
+  filter: blur(1px) !important;
 }
