@@ -18,11 +18,15 @@ html.yt-audio-only-active ytd-merch-shelf-renderer {
     display: none !important;
 }
 
-/* Blur all thumbnails */
-html.yt-audio-only-active yt-thumbnail-view-model {
-  filter: brightness(0.7) !important;
+html.yt-audio-only-active ytd-watch-next-secondary-results-renderer {
+    display: none !important;
 }
 
-html.yt-audio-only-active yt-thumbnail-view-model img {
-  filter: blur(1px) !important;
+html.yt-audio-only-active #secondary {
+    display: none !important;
+} 
+
+/* Blur all thumbnails */
+html.yt-audio-only-active yt-thumbnail-view-model {
+  filter: blur(1px) brightness(0.5) !important;
 }
