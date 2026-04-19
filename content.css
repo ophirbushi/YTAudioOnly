@@ -10,21 +10,28 @@ html.yt-audio-only-active ytd-moving-thumbnail-renderer {
   display: none !important;
 }
 
+/* Block hover video previews in home page */
 html.yt-audio-only-active ytd-video-preview {
     display: none !important;
 }
 
+/* Hide merch shelf */
 html.yt-audio-only-active ytd-merch-shelf-renderer {
     display: none !important;
 }
 
+/* Hide Thumbnails in video screen */
 html.yt-audio-only-active ytd-watch-next-secondary-results-renderer {
     display: none !important;
 }
-
 html.yt-audio-only-active #secondary {
     display: none !important;
 } 
+
+/* Hide YouTube Shorts */
+html.yt-audio-only-active ytd-rich-shelf-renderer {
+    display: none !important;
+}
 
 /* Blur all thumbnails */
 html.yt-audio-only-active yt-thumbnail-view-model {
